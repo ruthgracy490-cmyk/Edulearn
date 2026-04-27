@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help - EduLearn</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">EduLearn</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="courses.html" class="nav-link">Courses</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pages.html" class="nav-link">Pages</a>
+                </li>
+                <li class="nav-item">
+                    <a href="help.html" class="nav-link active">Help</a>
+                </li>
+            </ul>
+            <div class="auth-buttons">
+                <button class="login-btn" onclick="openLoginModal()">Login</button>
+                <button class="join-btn" onclick="openJoinModal()">Join Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeLoginModal()">&times;</span>
+            <h2>Login to Your Account</h2>
+            <form class="login-form">
+                <div class="form-group">
+                    <label for="loginEmail">Email Address</label>
+                    <input type="email" id="loginEmail" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" name="password" placeholder="Enter your password" required>
+                </div>
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="rememberMe" name="rememberMe">
+                    <label for="rememberMe">Remember me</label>
+                </div>
+                <button type="submit" class="submit-btn">Login</button>
+                <p class="form-footer">Don't have an account? <a href="#" onclick="switchToRegister()">Register here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeRegisterModal()">&times;</span>
+            <h2>Create Your Account</h2>
+            <form class="register-form">
+                <div class="form-group">
+                    <label for="registerName">Full Name</label>
+                    <input type="text" id="registerName" name="fullName" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerEmail">Email Address</label>
+                    <input type="email" id="registerEmail" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerPassword">Password</label>
+                    <input type="password" id="registerPassword" name="password" placeholder="Create a password" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerConfirmPassword">Confirm Password</label>
+                    <input type="password" id="registerConfirmPassword" name="confirmPassword" placeholder="Confirm your password" required>
+                </div>
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+                    <label for="agreeTerms">I agree to the Terms and Conditions</label>
+                </div>
+                <button type="submit" class="submit-btn">Register</button>
+                <p class="form-footer">Already have an account? <a href="#" onclick="switchToLogin()">Login here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Help Header -->
+    <section class="page-header">
+        <h1>Help & Support</h1>
+    </section>
+
+    <!-- Help Content -->
+    <section class="page-content">
+        <div class="help-container">
+            <div class="help-section">
+                <h2>Frequently Asked Questions (FAQ)</h2>
+                
+                <div class="faq-item">
+                    <h4>How do I create an account?</h4>
+                    <p>Click on the "Join Now" button, fill in your details, and verify your email. You'll be ready to start learning in minutes!</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>Can I access courses offline?</h4>
+                    <p>Yes, you can download course materials to access offline. Premium members get additional download options.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>How long do I have access to a course?</h4>
+                    <p>Once enrolled, you have lifetime access to course materials. You can learn at your own pace, anytime.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>What payment methods do you accept?</h4>
+                    <p>We accept credit cards, debit cards, PayPal, and various digital payment methods. All payments are secure and encrypted.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>Can I get a refund?</h4>
+                    <p>We offer a 30-day money-back guarantee if you're not satisfied with your course.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>How do certificates work?</h4>
+                    <p>Upon completing a course and passing the final assessment, you'll receive a certificate of completion that you can share online.</p>
+                </div>
+            </div>
+
+            <div class="help-section">
+                <h2>Contact Support</h2>
+                <p>If you couldn't find the answer to your question, our support team is here to help!</p>
+                
+                <div class="contact-methods">
+                    <div class="contact-box">
+                        <h3>📧 Email</h3>
+                        <p>support@edulearn.com</p>
+                        <p style="font-size: 12px; color: #999;">Response time: 24 hours</p>
+                    </div>
+
+                    <div class="contact-box">
+                        <h3>💬 Live Chat</h3>
+                        <p>Available 24/7</p>
+                        <button class="contact-btn">Start Chat</button>
+                    </div>
+
+                    <div class="contact-box">
+                        <h3>📞 Phone</h3>
+                        <p>1-800-EDULEARN</p>
+                        <p style="font-size: 12px; color: #999;">Mon-Fri: 9 AM - 6 PM EST</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="help-section">
+                <h2>Troubleshooting</h2>
+                
+                <div class="faq-item">
+                    <h4>I can't login to my account</h4>
+                    <p>Try resetting your password using the "Forgot Password" option. If the issue persists, contact our support team.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>Videos are not playing</h4>
+                    <p>Check your internet connection, clear your browser cache, or try a different browser. Most videos work best on Chrome or Firefox.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>I'm having audio issues</h4>
+                    <p>Ensure your device volume is on and speakers are properly connected. Check browser settings to allow audio playback.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>Course content won't load</h4>
+                    <p>Refresh the page, disable browser extensions, or try incognito mode. Ensure you have a stable internet connection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 EduLearn. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pages - EduLearn</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">EduLearn</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="courses.html" class="nav-link">Courses</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pages.html" class="nav-link active">Pages</a>
+                </li>
+                <li class="nav-item">
+                    <a href="help.html" class="nav-link">Help</a>
+                </li>
+            </ul>
+            <div class="auth-buttons">
+                <button class="login-btn" onclick="openLoginModal()">Login</button>
+                <button class="join-btn" onclick="openJoinModal()">Join Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeLoginModal()">&times;</span>
+            <h2>Login to Your Account</h2>
+            <form class="login-form">
+                <div class="form-group">
+                    <label for="loginEmail">Email Address</label>
+                    <input type="email" id="loginEmail" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" name="password" placeholder="Enter your password" required>
+                </div>
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="rememberMe" name="rememberMe">
+                    <label for="rememberMe">Remember me</label>
+                </div>
+                <button type="submit" class="submit-btn">Login</button>
+                <p class="form-footer">Don't have an account? <a href="#" onclick="switchToRegister()">Register here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeRegisterModal()">&times;</span>
+            <h2>Create Your Account</h2>
+            <form class="register-form">
+                <div class="form-group">
+                    <label for="registerName">Full Name</label>
+                    <input type="text" id="registerName" name="fullName" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerEmail">Email Address</label>
+                    <input type="email" id="registerEmail" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerPassword">Password</label>
+                    <input type="password" id="registerPassword" name="password" placeholder="Create a password" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerConfirmPassword">Confirm Password</label>
+                    <input type="password" id="registerConfirmPassword" name="confirmPassword" placeholder="Confirm your password" required>
+                </div>
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+                    <label for="agreeTerms">I agree to the Terms and Conditions</label>
+                </div>
+                <button type="submit" class="submit-btn">Register</button>
+                <p class="form-footer">Already have an account? <a href="#" onclick="switchToLogin()">Login here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Pages Header -->
+    <section class="page-header">
+        <h1>Additional Pages</h1>
+    </section>
+
+    <!-- Pages Content -->
+    <section class="page-content">
+        <div class="pages-grid">
+            <div class="page-box">
+                <h3>📚 Student Resources</h3>
+                <p>Access study materials, lecture notes, and additional resources for all our courses.</p>
+                <a href="#" class="page-link">Explore Resources</a>
+            </div>
+
+            <div class="page-box">
+                <h3>🏆 Success Stories</h3>
+                <p>Read inspiring stories from students who have successfully completed our courses.</p>
+                <a href="#" class="page-link">View Stories</a>
+            </div>
+
+            <div class="page-box">
+                <h3>👨‍🏫 Meet Our Instructors</h3>
+                <p>Learn about our experienced instructors and their expertise in various fields.</p>
+                <a href="#" class="page-link">Meet The Team</a>
+            </div>
+
+            <div class="page-box">
+                <h3>📅 Schedule & Calendar</h3>
+                <p>Check course schedules, upcoming live sessions, and important dates.</p>
+                <a href="#" class="page-link">View Calendar</a>
+            </div>
+
+            <div class="page-box">
+                <h3>💼 Career Services</h3>
+                <p>Get job assistance, resume reviews, and career guidance from our experts.</p>
+                <a href="#" class="page-link">Career Support</a>
+            </div>
+
+            <div class="page-box">
+                <h3>🤝 Community Forum</h3>
+                <p>Connect with other learners, share experiences, and get peer support.</p>
+                <a href="#" class="page-link">Join Community</a>
+            </div>
+
+            <div class="page-box">
+                <h3>📜 Certificates</h3>
+                <p>Earn and showcase professional certificates upon course completion.</p>
+                <a href="#" class="page-link">View Certificates</a>
+            </div>
+
+            <div class="page-box">
+                <h3>📰 Blog</h3>
+                <p>Stay updated with latest trends, tips, and insights in online education.</p>
+                <a href="#" class="page-link">Read Blog</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 EduLearn. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

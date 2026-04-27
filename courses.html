@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - EduLearn</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">EduLearn</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="courses.html" class="nav-link active">Courses</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pages.html" class="nav-link">Pages</a>
+                </li>
+                <li class="nav-item">
+                    <a href="help.html" class="nav-link">Help</a>
+                </li>
+            </ul>
+            <div class="auth-buttons">
+                <button class="login-btn" onclick="openLoginModal()">Login</button>
+                <button class="join-btn" onclick="openJoinModal()">Join Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeLoginModal()">&times;</span>
+            <h2>Login to Your Account</h2>
+            <form class="login-form">
+                <div class="form-group">
+                    <label for="loginEmail">Email Address</label>
+                    <input type="email" id="loginEmail" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" name="password" placeholder="Enter your password" required>
+                </div>
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="rememberMe" name="rememberMe">
+                    <label for="rememberMe">Remember me</label>
+                </div>
+                <button type="submit" class="submit-btn">Login</button>
+                <p class="form-footer">Don't have an account? <a href="#" onclick="switchToRegister()">Register here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeRegisterModal()">&times;</span>
+            <h2>Create Your Account</h2>
+            <form class="register-form">
+                <div class="form-group">
+                    <label for="registerName">Full Name</label>
+                    <input type="text" id="registerName" name="fullName" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerEmail">Email Address</label>
+                    <input type="email" id="registerEmail" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerPassword">Password</label>
+                    <input type="password" id="registerPassword" name="password" placeholder="Create a password" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerConfirmPassword">Confirm Password</label>
+                    <input type="password" id="registerConfirmPassword" name="confirmPassword" placeholder="Confirm your password" required>
+                </div>
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+                    <label for="agreeTerms">I agree to the Terms and Conditions</label>
+                </div>
+                <button type="submit" class="submit-btn">Register</button>
+                <p class="form-footer">Already have an account? <a href="#" onclick="switchToLogin()">Login here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Courses Header -->
+    <section class="page-header">
+        <h1>Our Courses</h1>
+    </section>
+
+    <!-- Courses Grid -->
+    <section class="page-content">
+        <div class="filter-section">
+            <input type="text" id="courseSearch" placeholder="Search courses...">
+        </div>
+
+        <div class="courses-container">
+            <div class="course-card">
+                <div class="course-image" style="background: url('web.jpg') center/cover no-repeat;"></div>
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS, JavaScript and build stunning websites</p>
+                <div class="course-meta">
+                    <span class="course-level">Beginner</span>
+                    <span class="course-price">$49.99</span>
+                </div>
+                <button class="enroll-btn">Enroll Now</button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-image" style="background: url('data.jpg') center/cover no-repeat;"></div>
+                <h3>Data Science</h3>
+                <p>Master Python, analytics, and machine learning fundamentals</p>
+                <div class="course-meta">
+                    <span class="course-level">Intermediate</span>
+                    <span class="course-price">$59.99</span>
+                </div>
+                <button class="enroll-btn">Enroll Now</button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-image" style="background: url('digital.jpeg') center/cover no-repeat;"></div>
+                <h3>Digital Marketing</h3>
+                <p>Learn SEO, social media, and content marketing strategies</p>
+                <div class="course-meta">
+                    <span class="course-level">Beginner</span>
+                    <span class="course-price">$44.99</span>
+                </div>
+                <button class="enroll-btn">Enroll Now</button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-image" style="background: url('mobile.jpeg') center/cover no-repeat;"></div>
+                <h3>Mobile App Development</h3>
+                <p>Build iOS and Android apps with modern frameworks</p>
+                <div class="course-meta">
+                    <span class="course-level">Intermediate</span>
+                    <span class="course-price">$64.99</span>
+                </div>
+                <button class="enroll-btn">Enroll Now</button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-image" style="background: url('edulearn1.jpg') center/cover no-repeat;"></div>
+                <h3>UI/UX Design</h3>
+                <p>Create beautiful user interfaces and user experiences</p>
+                <div class="course-meta">
+                    <span class="course-level">Beginner</span>
+                    <span class="course-price">$54.99</span>
+                </div>
+                <button class="enroll-btn">Enroll Now</button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-image" style="background: url('edu1.jpg') center/cover no-repeat;"></div>
+                <h3>Cloud Computing</h3>
+                <p>Deploy and manage applications on cloud platforms</p>
+                <div class="course-meta">
+                    <span class="course-level">Advanced</span>
+                    <span class="course-price">$69.99</span>
+                </div>
+                <button class="enroll-btn">Enroll Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 EduLearn. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
